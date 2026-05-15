@@ -160,7 +160,7 @@ class WhatIfActivity : BaseActivity() {
 
         // These are needed for MathJax
         binding.web.settings.domStorageEnabled = true
-        binding.web.settings.allowUniversalAccessFromFileURLs = true
+        binding.web.settings.allowFileAccessFromFileURLs = true
 
         binding.web.setOnTouchListener(object : OnSwipeTouchListener(this@WhatIfActivity) {
             override fun onSwipeRight() {
